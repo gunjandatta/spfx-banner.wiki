@@ -1,0 +1,8 @@
+- [[Create Project|Step 1]]
+- [[Code Overview|Step 2]]
+  - [[Banner Configuration|Step 3]]
+  - [[Create the Banner|Step 4]]
+  - [[Test the Banner|Step 5]]
+  - [[Deployment Options|Step 6]]
+  - [[Package & Deploy|Step 7]]
+- [[Create SP2019 WSP|Step 8]]

@@ -1,0 +1,60 @@
+### [[Previous Step|Step 8]]
+
+# Create SharePoint 2019 WSP
+
+This step is only for SharePoint 2019 environments that want to deploy the SPFx solution globally.
+
+## Issue
+
+Currently, SharePoint 2019 only supports global deployments of SPFx WebParts. The issue is the associated web feature that will not be automatically enabled.
+
+## Solution
+
+Since the issue is related to an associated CustomAction, we can create a simple WSP solution that is deployed to the On-Premise farm targeting a Web Application. This will ensure the CustomAction is available on all webs.
+
+## Create Visual Studio Project
+
+This section will walkthrough creating the WSP solution for the SharePoint 2019 environment.
+
+### Create the SharePoint 2019 C# Empty Project
+
+Create the Visual Studio project. Use the `SharePoint 2019 C# Empty` project.
+
+![Create VS Project](./images/create-vs-project.png)
+
+Set the name of the solution and location for the project.
+
+![Configure VS Project](./images/configure-project.png)
+
+Ensure the `Deploy as a farm solution` is selected.
+
+![Deploy as Farm Solution](./images/deploy-as-farm-solution.png)
+
+### Add Empty Elements Item
+
+Right-click on the solution and add a `New Item`. Select the `Empty Element` type.
+
+![Add Empty Element](./images/add-empty-element.png)
+
+Reference the `./sharepoint/assets/elements.xml` file from the SPFx solution and copy the CustomAction element.
+
+```xml
+<CustomAction
+    Title="GlobalBanner"
+    Location="ClientSideExtension.ApplicationCustomizer"
+    ClientSideComponentId="3aac44bc-f81b-4650-966e-841358885d9c"
+    ClientSideComponentProperties="{&quot;webUrl&quot;:&quot;/sites/dev&quot;,&quot;fileUrl&quot;:&quot;siteassets/banner.json&quot;}">
+</CustomAction>
+```
+
+Paste this element inside the elements.
+
+![Elements](./images/add-custom-action.png)
+
+### Update Features
+
+Double-click the features and ensure the elements is added to it. Next, set the scope to `WebApplication`.
+
+### Build & Package Solution
+
+## Deploy Solution
