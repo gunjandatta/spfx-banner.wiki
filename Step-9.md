@@ -20,21 +20,21 @@ This section will walkthrough creating the WSP solution for the SharePoint 2019 
 
 Create the Visual Studio project. Use the `SharePoint 2019 C# Empty` project.
 
-![Create VS Project](./images/create-vs-project.png)
+![Create VS Project](https://github.com/gunjandatta/spfx-banner/wiki/images/create-vs-project.png)
 
 Set the name of the solution and location for the project.
 
-![Configure VS Project](./images/configure-project.png)
+![Configure VS Project](https://github.com/gunjandatta/spfx-banner/wiki/images/configure-project.png)
 
 Ensure the `Deploy as a farm solution` is selected.
 
-![Deploy as Farm Solution](./images/deploy-as-farm-solution.png)
+![Deploy as Farm Solution](https://github.com/gunjandatta/spfx-banner/wiki/images/deploy-as-farm-solution.png)
 
 ### Add Empty Elements Item
 
 Right-click on the solution and add a `New Item`. Select the `Empty Element` type.
 
-![Add Empty Element](./images/add-empty-element.png)
+![Add Empty Element](https://github.com/gunjandatta/spfx-banner/wiki/images/add-empty-element.png)
 
 Reference the `./sharepoint/assets/elements.xml` file from the SPFx solution and copy the CustomAction element.
 
@@ -49,19 +49,19 @@ Reference the `./sharepoint/assets/elements.xml` file from the SPFx solution and
 
 Paste this element inside the elements.
 
-![Elements](./images/add-custom-action.png)
+![Elements](https://github.com/gunjandatta/spfx-banner/wiki/images/add-custom-action.png)
 
 ### Update Features
 
 Double-click the features and ensure the elements is added to it. Next, set the scope to `WebApplication`.
 
-![Update Feature Scope](./images/update-feature-scope.png)
+![Update Feature Scope](https://github.com/gunjandatta/spfx-banner/wiki/images/update-feature-scope.png)
 
 ### Build & Package Solution
 
 Right-click on the project and select `Publish...`. Select the location to store the file and click on `Publish`.
 
-![Publish Solution](./images/publish-wsp.png)
+![Publish Solution](https://github.com/gunjandatta/spfx-banner/wiki/images/publish-wsp.png)
 
 ## Deploy Solution
 
@@ -83,8 +83,8 @@ The solution has the "Automatically Activate" option set, but if you choose to n
 
 Access a site that isn't defined in the configuration and validate the default banner.
 
-![Demo 1](./images/demo-2019-1.png)
+![Demo 1](https://github.com/gunjandatta/spfx-banner/wiki/images/demo-2019-1.png)
 
 Access a site that is defined in the configuration and validate the default banner.
 
-![Demo 2](./images/demo-2019-2.png)
+![Demo 2](https://github.com/gunjandatta/spfx-banner/wiki/images/demo-2019-2.png)

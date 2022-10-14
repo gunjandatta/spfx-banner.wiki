@@ -31,7 +31,7 @@ The `./config/serve.json` properties will need to be updated to test the solutio
 
 Run `gulp serve` to start testing the solution. It will automatically open the test page defined. Once opened, click on `Load debug scripts` to view the page.
 
-![Load Debug Scripts](./images/load-debug-scripts.png)
+![Load Debug Scripts](https://github.com/gunjandatta/spfx-banner/wiki/images/load-debug-scripts.png)
 
 _Note - If you get an error stating the manifest couldn't be loaded, refresh the page after ensuring the solution has been compiled and is ready to serve the test page._
 
@@ -39,13 +39,13 @@ _Note - If you get an error stating the manifest couldn't be loaded, refresh the
 
 The configuration file has an entry for our /sites/dev site, so it should display the custom banner, as shown below.
 
-![Dev Site Test](./images/test-banner-1.png)
+![Dev Site Test](https://github.com/gunjandatta/spfx-banner/wiki/images/test-banner-1.png)
 
 ### View Other Site
 
 Now update the url and remove "/sites/dev" to test against another site. This should display the default banner, since no configuration is set for it.
 
-![Home Site Test](./images/test-banner-2.png)
+![Home Site Test](https://github.com/gunjandatta/spfx-banner/wiki/images/test-banner-2.png)
 
 _Note - You will need to keep the querystring information, in order to test the banner solution._
 
@@ -53,6 +53,6 @@ _Note - You will need to keep the querystring information, in order to test the 
 
 On either page, if you press `Ctrl+F12` it will open the `Developer Dashboard`. This is an extremely useful tool for troubleshooting issues.
 
-![Developer Dashboard](./images/developer-dashboard.png)
+![Developer Dashboard](https://github.com/gunjandatta/spfx-banner/wiki/images/developer-dashboard.png)
 
 ### [[Next Step|Step 7]]
