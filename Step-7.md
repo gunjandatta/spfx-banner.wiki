@@ -28,7 +28,7 @@ This generated file is the associated Web Feature that is deployed with the SPFx
 
 ## SharePoint 2019
 
-The `skipFeatureDeployment` feature can be set, but if you try to deploy this solution it will not activate the Web feature associated with the solution. We will create the additional WSP solution for global deployments in SP2019 On-Premise environments in [[Step 9|Step 9]]. Similar to SPO, we will update the properties to reflect the location of the configuration file.
+The `skipFeatureDeployment` feature is also required to be set. When we deploy this solution globally, it will make the SPFx App available on all sites but will not activate the Web feature associated with the solution. We will create the additional WSP solution for global deployments in SP2019 On-Premise environments in [[Step 9|Step 9]] to complete this part. Similar to SPO, we will update the properties to reflect the location of the configuration file.
 
 ### Elements (./sharepoint/elements.xml)
 
@@ -47,7 +47,5 @@ The `skipFeatureDeployment` feature can be set, but if you try to deploy this so
 ## Configuration Updates
 
 For SharePoint Online, a `Tenant Wide Extensions` list contains the current deployments. The `Component Properties` can be updated after deployment. SharePoint 2019 doesn't have a similar list, most likely due to SP2019 not supporting global deployments of extensions.
-
-![Tenant Wide Extensions]()
 
 ### [[Next Step|Step 8]]

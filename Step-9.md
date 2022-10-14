@@ -55,6 +55,36 @@ Paste this element inside the elements.
 
 Double-click the features and ensure the elements is added to it. Next, set the scope to `WebApplication`.
 
+![Update Feature Scope](./images/update-feature-scope.png)
+
 ### Build & Package Solution
 
+Right-click on the project and select `Publish...`. Select the location to store the file and click on `Publish`.
+
+![Publish Solution](./images/publish-wsp.png)
+
 ## Deploy Solution
+
+Run the `SharePoint Management Shell` as an admin and run the following command to add the solution to the farm.
+
+```powershell
+Add-SPSolution -LiteralPath C:\code\GlobalBanner\GlobalBanner.wsp
+```
+
+Run the following command to install the solution.
+
+```powershell
+Install-SPSolution -Identity {Solution GUID} -GACDeployment
+```
+
+The solution has the "Automatically Activate" option set, but if you choose to not enable this then you will need to deploy the solution. This may take a minute to complete.
+
+## Test Solution
+
+Access a site that isn't defined in the configuration and validate the default banner.
+
+![Demo 1](./images/demo-2019-1.png)
+
+Access a site that is defined in the configuration and validate the default banner.
+
+![Demo 2](./images/demo-2019-2.png)

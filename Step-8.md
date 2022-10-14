@@ -1,8 +1,10 @@
 ### [[Previous Step|Step 7]]
 
-# Package & Deploy
+# Package & Deploy to SharePoint
 
 Run `npm run package` to clean, build, bundle and package the solution.
+
+_Note - For a SP2019 environment, you may have to run the commands separately. I've added the package build to minimize this into a single command. If you are experiencing errors, try to run them individually._
 
 ## Lint Issues
 

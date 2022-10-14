@@ -20,7 +20,10 @@ yo @microsoft/sharepoint
 Enter the following options: _(Use default option if not displayed below)_
 
 * Solution Name: **spfx-forms**
-* Type of Solution: **Extensions**
+* Baseline Package Target: **SharePoint 2019 onwards, including SharePoint Online**
+* Location: **Use current folder**
+* Allow tenant deployment: **Yes**
+* Type of Solution: **Extension**
 * Type of Extension: **Application Customizer**
 * Application Customizer Name: **GlobalBanner**
 

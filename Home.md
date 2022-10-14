@@ -23,5 +23,5 @@ This demo will give a step-by-step tutorial of creating custom banner that suppo
   - [[Render the Banner|Step 5]]
   - [[Test the Banner|Step 6]]
   - [[Deployment Options|Step 7]]
-  - [[Package & Deploy|Step 8]]
+  - [[Package & Deploy to SharePoint|Step 8]]
 - [[Create SP2019 WSP|Step 9]]
