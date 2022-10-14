@@ -2,7 +2,15 @@
 
 This demo will give a step-by-step tutorial of creating custom banner that supports both SPO and SP2019.
 
-![Demo](https://github.com/gunjandatta/spfx-forms/wiki/images/demo-banner.png)
+<table><tr><td>
+
+![Demo](https://github.com/gunjandatta/spfx-forms/wiki/images/demo-1.png)
+
+</td><td>
+
+![Demo](https://github.com/gunjandatta/spfx-forms/wiki/images/demo-2.png)
+
+</td></tr></table>
 
 ## Required Tools
 
